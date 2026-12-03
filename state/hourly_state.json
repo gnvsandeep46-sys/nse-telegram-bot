@@ -1,1 +1,1 @@
-{"date": "2026-12-03", "runs": {"11": 1}, "run_no": 1, "prev_vix": 15.46, "prev_vix_label": "11:45", "prev_gainers": ["FORTIS", "UNOMINDA", "MAXHEALTH", "NH", "VOLTAS"], "prev_losers": ["CROMPTON", "CENTRALBK", "AUBANK", "BANKINDIA", "PNB"]}
+{"date": "2026-12-03", "runs": {"11": 1, "14": 2}, "run_no": 2, "prev_vix": 15.57, "prev_vix_label": "14:32", "prev_gainers": ["FORTIS", "MAXHEALTH", "SAREGAMA", "MEDANTA", "UNOMINDA"], "prev_losers": ["CROMPTON", "FEDERALBNK", "CENTRALBK", "SBICARD", "PNB"]}
